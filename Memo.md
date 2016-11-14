@@ -1,10 +1,10 @@
 Ansible looks for configuration file as follows
 
-> ./ansible.cfg
+` ./ansible.cfg`
 
-> ~/.ansible.cfg
+ `~/.ansible.cfg`
 
-> /etc/ansible/ansible.cfg
+ `/etc/ansible/ansible.cfg`
 
 
 
